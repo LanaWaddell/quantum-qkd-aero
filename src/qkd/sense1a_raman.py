@@ -1057,7 +1057,8 @@ PARAMETER_REGISTRY: tuple[dict[str, str], ...] = (
      "source": "declared", "status": "ASSUMED"},
     {"name": "minimum interior-record probability (binary curve)", "value": "0.99", "unit": "1",
      "source": "declared reporting rule; introduced after the first evaluation run, so it "
-               "is not part of the original evaluation specification", "status": "ASSUMED"},
+               "is not part of the original evaluation specification; retained by PI "
+               "decision of 2026-12-07", "status": "ASSUMED"},
     {"name": "calibration uncertainty sigma_K", "value": "0, 0.005, 0.01 (hypothetical)",
      "unit": "1", "source": "declared sensitivity cases; analytic only, not simulated",
      "status": "ASSUMED"},
