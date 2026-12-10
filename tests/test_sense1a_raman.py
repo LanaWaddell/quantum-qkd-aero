@@ -625,6 +625,10 @@ def test_evaluation_spec_matches_frozen_values():
     assert spec.min_expected_for_spread_test == 1000.0
     assert spec.fixed_rate_hz == 1000.0 and spec.recovery_margin_s == 50e-9
     assert spec.min_interior_record_probability == 0.99
+    assert spec.target_k == 1.0
+    assert spec.profile_fibre_length_km == 50.0
+    assert spec.group_index == sense.GROUP_INDEX_ASSUMED == 1.468
+    assert spec.background_exposure_ratio == 10.0
 
 
 def test_rate_modes_distinguish_fibre_length_from_position():

@@ -1084,8 +1084,11 @@ RECONCILIATION_MIN_COUNTS = 10.0
 
 @dataclass(frozen=True)
 class EvaluationSpec:
-    """Frozen evaluation specification.  Thresholds are not adjusted after
-    evaluation begins.
+    """Frozen evaluation specification.  Each evaluation run is assessed under
+    the criteria declared for it, and those criteria are fixed before that run
+    begins.  A criterion added after an earlier run is a documented amendment
+    with its own chronology; it is not part of the specification under which
+    the earlier run was made.
 
     Rate modes distinguish total interrogated fibre length ``L`` from the
     measurement position ``z``:
@@ -1101,7 +1104,9 @@ class EvaluationSpec:
     strictly inside (0, 1) in both channels) at which the binary-gate
     approximation is reported as a curve value.  It is an ordinary
     estimator-domain diagnostic.  The formal value, the empirical estimate
-    availability, and the reason codes are always exported separately.
+    availability, and the reason codes are always exported separately.  It was
+    introduced after the first evaluation run and is not part of the original
+    evaluation specification; the parameter registry records its chronology.
     """
 
     range_km: tuple[float, ...] = (0.0, 0.5, 1.0, 2.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 40.0, 50.0)
